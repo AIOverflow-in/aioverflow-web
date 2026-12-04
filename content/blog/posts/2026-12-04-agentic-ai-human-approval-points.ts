@@ -1,0 +1,15 @@
+import type { BlogPost } from "../types";
+
+export const post: BlogPost = {
+  "slug": "agentic-ai-human-approval-points",
+  "title": "Agentic AI: Deciding When to Ask for Human Approval",
+  "description": "Explore how to effectively integrate human oversight into AI systems where decisions and actions need approvals.",
+  "date": "2026-12-04",
+  "authorSlug": "chethan-reddy",
+  "tags": [
+    "AI Engineering",
+    "Human-AI Interaction",
+    "Automation"
+  ],
+  "body": "As AI systems become increasingly autonomous, a crucial question arises: when should these systems defer to human judgment? Automated solutions are expanding across industries, yet the challenge of integrating them with human oversight remains critical. At AI Overflow, we confront this challenge regularly, seeking the right balance in agentic AI approaches.\n\n## Defining Clear Boundaries\n\nThe first step in deciding when AI should seek human approval is to establish clear boundaries. Which decisions can be fully automated, and which should leave room for human intervention? For instance, in our product ScribeDesk, which assists with clinical documentation, the AI can draft comprehensive initial reports. However, due to the complexity and sensitivity of medical data, the finalized documents are always reviewed by a healthcare professional. Defining these boundaries requires a detailed understanding of the use case and the potential consequences of errors.\n\n## Assessing Risk Levels\n\nEvery AI decision-making process involves a certain level of risk, and understanding this risk is pivotal in automating responsibly. For instance, in high-stakes scenarios like finance or healthcare, where errors could have significant legal or ethical implications, our systems are designed to defer to human experts at critical junctures. On the other hand, in environments like pharmacy point-of-sale solutions, as seen in our Sell OS, where operations are more routine, AI can be more autonomous. Identifying these risk levels helps us decide when to implement checks that require human approval.\n\n## Balancing Autonomy and Oversight\n\nTo achieve effective AI integration, it's imperative to strike a balance between autonomy and oversight. This means designing systems capable of handling routine tasks efficiently while being intelligent enough to recognize situations where human judgment is needed. This balance enhances the value proposition of AI solutions by reducing the cognitive load on human operators while maintaining safety and reliability. The key is holistic system design that considers both technical and operational facets, ensuring seamless human-AI collaboration.\n\nAt AI Overflow, we understand that achieving this balance is not just about inserting checkpoints arbitrarily but about thoughtful system design that respects the purpose and context of its application. If you’re looking to integrate AI solutions that prioritize both efficiency and safety, [contact us](/contact) to explore how we can aid your business in finding that optimal intersection of autonomy and human oversight."
+};
